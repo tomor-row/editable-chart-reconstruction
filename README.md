@@ -1,5 +1,7 @@
 # Editable Chart Reconstruction
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A Codex skill for reconstructing charts and data graphics from images, PDFs, source code, or data as editable PowerPoint objects.
 
 ## Current status
